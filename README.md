@@ -6,9 +6,9 @@
 
 Hi, I'm Pol, a passionate and dedicated student at 42 Málaga, Spain. I am currently delving deep into the world of programming and technology, aiming to specialize in mobile application development, blockchain development, and video game development.
 
-![Portfolio](https://github.com/pablovilchez/portfolio)
+[Portfolio](https://github.com/pablovilchez/portfolio)
 
-![Mi Fortitú](https://github.com/pablovilchez/portfolio/blob/main/projects/mi%20fortitu.md) (only for 42 students)
+[Mi Fortitú](https://github.com/pablovilchez/portfolio/blob/main/projects/mi%20fortitu.md) (only for 42 students)
 
 ## Skills
 
