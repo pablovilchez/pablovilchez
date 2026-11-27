@@ -1,6 +1,6 @@
-![Banner](https://github.com/pablovilchez/pablovilchez/assets/50591830/565d9aa9-1325-42a8-bd54-ae4c5bc67ea5)
-
-# Hi, I'm Pablo Vílchez
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Pablo Vílchez — Full-Stack & Flutter Engineer" />
+</p>
 
 **Full-Stack & Flutter Engineer** — Designing, building, and shipping cross-platform mobile, desktop, and web applications with **Flutter**, **Dart**, and **Serverpod**. Trained at **42 Málaga** with a solid background in systems programming, networking, and clean architecture.
 
