@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" width="100%" alt="Pablo Vílchez — Full-Stack & Flutter Engineer" />
 </p>
 
-**Full-Stack & Flutter Engineer** — Designing, building, and shipping cross-platform mobile, desktop, and web applications with **Flutter**, **Dart**, and **Serverpod**. Trained at **42 Málaga** with a solid background in systems programming, networking, and clean architecture.
+**Full-Stack & Flutter Engineer** — Designing, building, and shipping cross-platform mobile and desktop applications with **Flutter**, **Dart**, and **Serverpod**. Trained at **42 Málaga** with a solid background in systems programming, networking, and clean architecture.
 
 Founder of **[Mysticode](https://pablovilchez.github.io/mysticode/)**, an independent studio for publishing Flutter apps on iOS and Android, alongside lead engineering and product roles on external production apps.
 
@@ -33,7 +33,6 @@ Founder of **[Mysticode](https://pablovilchez.github.io/mysticode/)**, an indepe
 - **[Join the Pool](https://github.com/pablovilchez/portfolio/blob/main/projects/join-the-pool.md)** *([App Store](https://apps.apple.com/app/join-the-pool/id6768427551) · [Google Play](https://play.google.com/store/apps/details?id=app.jointhepool.pool))*: Full-stack group gifting & shared pools app with Flutter, Serverpod 4, Flutter Admin panel, Firebase Messaging, WebSockets, and Shorebird OTA updates.
 - **[Olliefy](https://github.com/pablovilchez/portfolio/blob/main/projects/olliefy.md)** *([olliefy.com](https://olliefy.com))*: Social community app for skateboarders (spots, video clips, challenges, and gear marketplace). Role: Product Manager & Lead Developer.
 - **[FatumLink Cthulhu](https://github.com/pablovilchez/portfolio/blob/main/projects/fatumlink-cthulhu.md)**: Cross-platform desktop director (macOS, Windows, Linux) for *Call of Cthulhu* RPG sessions built with Flutter Desktop, BLoC, and Drift (SQLite).
-- **[Mente Habitable](https://github.com/pablovilchez/portfolio/blob/main/projects/mente-habitable.md)**: Editorial one-page website and visual identity built from scratch in semantic HTML5, CSS3, and vanilla JavaScript.
 - **42 Curriculum Foundations**: [Transcendence](https://github.com/pablovilchez/portfolio/blob/main/projects/transcendence.md) (Python/Django, JS, Solidity, WebSockets, Docker), [Webserv](https://github.com/pablovilchez/portfolio/blob/main/projects/webserv.md) (HTTP/1.1 in C++), [Inception](https://github.com/pablovilchez/portfolio/blob/main/projects/inception.md) (Docker), [Cub3D](https://github.com/pablovilchez/portfolio/blob/main/projects/cub3d.md) (3D Raycasting in C), and [ft_hangouts](https://github.com/pablovilchez/portfolio/blob/main/projects/hangouts.md) (Flutter).
 
 ---
